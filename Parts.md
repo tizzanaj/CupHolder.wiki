@@ -18,7 +18,6 @@ Any normal micro controller would work fine such as and Arduino, but we used a S
 Motor
 
 The type of servo motor you should used is relatively unimportant, but we used the Tower Pro micro servo 9g SG90.
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwip_oGAg9DTAhVI04MKHZmEB2IQjRwIBw&url=https%3A%2F%2Fcircuitdigest.com%2Farticle%2Fservo-motor-basics&psig=AFQjCNG5MyWIKR1ms2hVhO9c-62PPoesrA&ust=1493773747952925)
-
+![](https://circuitdigest.com/sites/default/files/field/image/Servo-Motor.jpg)
 
 
