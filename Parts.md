@@ -2,6 +2,7 @@ Parts List:
 - Adafruit Triple-Axis Accelerometer 
 - Sparkfun RedBoard
 - Kinex
+- Servo Motor
 
 
 Acclerometer
@@ -13,3 +14,6 @@ Sparkfun RedBoard
 
 Any normal micro controller would work fine such as and Arduino, but we used a Sparkfun Redboard pictured below.
 ![](https://cdn.sparkfun.com//assets/parts/1/1/7/2/2/13975-01.jpg) 
+
+Servo Motor
+
