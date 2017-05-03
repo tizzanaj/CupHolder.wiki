@@ -19,7 +19,7 @@ Any normal micro controller would work fine such as an Arduino, but we used a Sp
 
 **Motor**
 
-The type of servo motor you should used is relatively unimportant, but we used the Tower Pro micro servo 9g SG90. It has three connections, one is to 5V, one is to ground, and the last is to a digital pin in order to be able communicate with the motor and write what degree the motor should be at.
+The type of servo motor you should used is relatively unimportant, but we used the Tower Pro micro servo 9g SG90. It has three connections, one is to 5V, one is to ground, and the last is to a digital pin in order to communicate with the motor and write what degree the motor should be at.
 
 ![](https://github.com/tizzanaj/CupHolder/blob/master/images/Servo-Motor.jpg)
 
