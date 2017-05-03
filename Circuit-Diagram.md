@@ -1,4 +1,4 @@
-Here is a picture of our circuit and RedBoard wiring.  
+Here is a picture of our circuit and RedBoard wiring.   
 ![](https://github.com/tizzanaj/CupHolder/blob/master/images/circuit.jpg?raw=true)
 
 
