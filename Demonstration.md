@@ -1,0 +1,3 @@
+In this video you will see that the tilting cup holder doesn't spill any water whereas the stationary one spills water as the acceleration changes. When the cup turns it is taking the centrifugal force and redirecting it to the bottom of the cup causing the water to stay in the cup rather than splash out. Even sudden changes in direction are corrected by the cupholder. 
+
+[Cup holder Demonstraition](https://youtu.be/xVb7oSgqxfU)
