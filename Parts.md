@@ -1,7 +1,7 @@
 **Parts List:**
 - Adafruit Triple-Axis Accelerometer 
 - Sparkfun RedBoard
-- Kinex
+- K'nex
 - Tower Pro Micro Servo
 
 
